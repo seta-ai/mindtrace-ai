@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.py[cod]
+backend/venv/
+
+# Local database
+backend/*.db
+
+# Environment variables
+.env
+.env.*
